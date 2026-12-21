@@ -1,0 +1,8 @@
+[package]
+name = "allocra-integration"
+version = "0.2.0"
+edition = "2021"
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+allocra-vault = { path = "../contracts/vault" }
+allocra-router = { path = "../contracts/router" }

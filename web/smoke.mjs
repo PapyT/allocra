@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {scValToNative} from '@stellar/stellar-sdk';
+import {ROUTER,ASSET,DEMO_VENDOR,DEMO_REFERENCE,DEMO_SETTLEMENT,amount,xlm,invoiceValue,hex,readInvoice,readVault,read,b32,approvalReady,stateName} from './chain.mjs';
+const record=await readInvoice(DEMO_VENDOR,DEMO_REFERENCE);
+assert.equal(stateName(record.status),'Settled');
+assert.equal(record.invoice.total,100000000n);
+assert.equal(record.settled_ledger,6362152);
+const expected=[50000000n,70000000n,80000000n];
+const costs=[50000000n,30000000n,20000000n];
+const allocations=record.invoice.allocations;
+assert.equal(allocations.length,3);
+for(let j=0;j<allocations.length;j++){const {policy,balance}=await readVault(allocations[j].vault);assert.equal(policy.router,ROUTER);assert.equal(policy.token,ASSET);assert.equal(balance,expected[j]);assert.equal(allocations[j].amount,costs[j]);console.log('VAULT',j+1,xlm(balance),policy.owner);}
+const encoded=invoiceValue({vendor:DEMO_VENDOR,reference:DEMO_REFERENCE,doc:hex(record.invoice.doc),category:1,version:1,allocations:allocations.map(a=>({vault:a.vault,amount:xlm(a.amount).split(' ')[0]}))});
+assert.deepEqual(scValToNative(encoded),record.invoice);
+assert.equal(amount('1.0000001'),10000001n);
+assert.throws(()=>amount('0'));assert.throws(()=>amount('1.00000001'));assert.throws(()=>amount('1e2'));
+assert.throws(()=>invoiceValue({vendor:DEMO_VENDOR,reference:DEMO_REFERENCE,doc:hex(record.invoice.doc),category:1,version:1,allocations:[{vault:allocations[0].vault,amount:'5'},{vault:allocations[0].vault,amount:'5'}]}));
+const sample={approval:{amount:50000000n,expiry:2000000000n,epoch:3},policy:{vendor:DEMO_VENDOR,category:1,cap:100000000n,epoch:3},balance:100000000n,allocation:{amount:50000000n},invoice:{vendor:DEMO_VENDOR,category:1},now:1900000000};
+assert(approvalReady(sample));assert(!approvalReady({...sample,balance:100n}));assert(!approvalReady({...sample,now:2100000000}));assert(!approvalReady({...sample,policy:{...sample.policy,epoch:4}}));
+const chainReceipt=await fetch('https://horizon-testnet.stellar.org/transactions/'+DEMO_SETTLEMENT).then(r=>{if(!r.ok)throw Error('Horizon '+r.status);return r.json()});assert(chainReceipt.successful);assert.equal(chainReceipt.ledger,6362152);console.log('SETTLED',record.settled_ledger,DEMO_SETTLEMENT);console.log('PASS: live SDK reads, invoice serialization, exact amounts, approval eligibility and public receipt');

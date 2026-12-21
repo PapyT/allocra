@@ -1,0 +1,22 @@
+{
+  "name": "allocra-workspace",
+  "version": "0.1.0",
+  "description": "Stellar testnet treasury coordination workspace",
+  "main": "index.js",
+  "scripts": {
+    "test": "node smoke.mjs && node discovery.test.mjs",
+    "build": "esbuild client.mjs --bundle --format=esm --platform=browser --outfile=bundle.js --minify",
+    "start": "node server.cjs",
+    "build:static": "npm run build && node build-static.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@stellar/freighter-api": "6.0.2",
+    "@stellar/stellar-sdk": "17.5.0",
+    "esbuild": "0.28.2"
+  },
+  "private": true
+}

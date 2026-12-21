@@ -1,0 +1,41 @@
+{
+  "network": "TESTNET",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "deployer": "GC4ZGLOS44GEN2KS3XMBOP7DMK6VYNKUPBWGXGF53ETQK4D37YSNUVW7",
+  "routerId": "CBDM2YZLBUKWVBIBT655TB2FB3ZAVN4MT6YP5MI4QAXMOC6UPYMKX6SF",
+  "nativeAssetId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "vaultWasmHash": "b20a78e6dcbb19b7829bf0c96533013830d2ee1e6da07b1ee01bc5b08b7f5ae2",
+  "routerWasmHash": "889138485dc592aed2028e8bab7f8c90f96ffe751a25d3dcb7be7383a7b34e39",
+  "transactions": [
+    {
+      "operation": "vault_upload",
+      "hash": "ee08ea7bd875f1320b49f8947c22b84609b4e8b89d5ca82e6d637ec58171ca0a",
+      "ledger": 6353543,
+      "feeStroops": 48712692
+    },
+    {
+      "operation": "router_upload",
+      "hash": "7f6f18e61c66dc4a5ff7a9cd4e2d4130288b4883618f8fedb322ab9568f4a05f",
+      "ledger": 6353671,
+      "feeStroops": 74415126
+    },
+    {
+      "operation": "router_deploy",
+      "hash": "0943e495e898a53d6065f11735753ae3d302b768968a43960dffb240c8cc45f1",
+      "ledger": 6353793,
+      "feeStroops": 206085
+    }
+  ],
+  "totalFeeStroops": 123333903,
+  "verifiedAt": "2026-12-20",
+  "verification": {
+    "transactionSuccess": true,
+    "routerWasmMatches": true,
+    "vaultWasmMatches": true,
+    "assetReadMatches": true,
+    "factoryCreateSimulation": "SUCCESS (not broadcast)",
+    "settlementTest": "PENDING",
+    "securityReview": "PENDING"
+  }
+}

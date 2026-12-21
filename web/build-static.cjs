@@ -1,0 +1,1 @@
+const fs=require('node:fs');const path=require('node:path');const dir=path.join(__dirname,'dist');fs.mkdirSync(dir,{recursive:true});for(const name of ['index.html','style.css','bundle.js'])fs.copyFileSync(path.join(__dirname,name),path.join(dir,name));console.log('Static publish output: '+dir);

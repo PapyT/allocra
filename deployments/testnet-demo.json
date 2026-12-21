@@ -1,0 +1,213 @@
+{
+    "owners":  [
+                   "GDGW6C3ZCWU6YZ4ZGLQ7U5OSFWV4MQB4Z3BJK6LA2RNFMTDKQJWRRXM6",
+                   "GDHIQG67EVSP3EFCKYFTMGECAXMAYSM43DKACASI3XQAWFZT4POR7H6K",
+                   "GCASR2PKNBSO53R5D2KZSNLESO6G7JG4JDXKB2ETXJHFN7ZWCU5DQJPK"
+               ],
+    "nonce":  "2026122101",
+    "router":  "CBDM2YZLBUKWVBIBT655TB2FB3ZAVN4MT6YP5MI4QAXMOC6UPYMKX6SF",
+    "after-settlement":  [
+                             50000000,
+                             70000000,
+                             80000000,
+                             100198753383
+                         ],
+    "reference":  "c321212121212121212121212121212121212121212121212121212121212121",
+    "digest":  "30cb99a5c855170b83acf500ff06f32f136a4a90953732976b54b5e3fa3ee82e",
+    "doc":  "abababababababababababababababababababababababababababababababab",
+    "asset":  "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+    "steps":  {
+                  "after-rejection-1":  {
+                                            "result":  "\"100000000\"",
+                                            "tx":  "",
+                                            "exit":  0
+                                        },
+                  "settle":  {
+                                 "result":  {
+
+                                            },
+                                 "tx":  "a045f7c353e6ae3bb584f013855f9d3b7f6d1984c459347f4e79b2985a330fb9",
+                                 "exit":  0
+                             },
+                  "after-settlement-2":  {
+                                             "result":  "\"80000000\"",
+                                             "tx":  "",
+                                             "exit":  0
+                                         },
+                  "after-replay-2":  {
+                                         "result":  "\"80000000\"",
+                                         "tx":  "",
+                                         "exit":  0
+                                     },
+                  "approve-2":  {
+                                    "result":  {
+
+                                               },
+                                    "tx":  "f911e0584d496bd925fe1387b71ae520bf7684811fd12967b52b5b8cdc491efe",
+                                    "exit":  0
+                                },
+                  "after-rejection-0":  {
+                                            "result":  "\"100000000\"",
+                                            "tx":  "",
+                                            "exit":  0
+                                        },
+                  "after-replay-3":  {
+                                         "result":  "\"100198753383\"",
+                                         "tx":  "",
+                                         "exit":  0
+                                     },
+                  "after-replay-1":  {
+                                         "result":  "\"70000000\"",
+                                         "tx":  "",
+                                         "exit":  0
+                                     },
+                  "before-2":  {
+                                   "result":  "\"100000000\"",
+                                   "tx":  "",
+                                   "exit":  0
+                               },
+                  "after-replay-0":  {
+                                         "result":  "\"50000000\"",
+                                         "tx":  "",
+                                         "exit":  0
+                                     },
+                  "after-rejection-2":  {
+                                            "result":  "\"100000000\"",
+                                            "tx":  "",
+                                            "exit":  0
+                                        },
+                  "create-1":  {
+                                   "result":  "\"CBJOQI5PZPAYW5PJ5NUFWQSAT6NMCGVJNHNEIGJRZBNCC4ARYN6KUQ6V\"",
+                                   "tx":  "a8adf733066ea9bef8c2ae822e5c36dba594a5f43abc56cceef2d9111cf8c36f",
+                                   "exit":  0
+                               },
+                  "after-rejection-3":  {
+                                            "result":  "\"100098753383\"",
+                                            "tx":  "",
+                                            "exit":  0
+                                        },
+                  "record-open":  {
+                                      "result":  "{\"commitment\":\"30cb99a5c855170b83acf500ff06f32f136a4a90953732976b54b5e3fa3ee82e\",\"invoice\":{\"allocations\":[{\"amount\":\"50000000\",\"vault\":\"CBHR4OF6NLZJA2W6RFKWXHYFGHGE4IO4ZC6GQD6UBPKKZFC4SG6N4QPX\"},{\"amount\":\"30000000\",\"vault\":\"CBJOQI5PZPAYW5PJ5NUFWQSAT6NMCGVJNHNEIGJRZBNCC4ARYN6KUQ6V\"},{\"amount\":\"20000000\",\"vault\":\"CAS6T7QQHHBXLMLHOGBN63IM7HEW3SNUOCP6H6FG5KZXACZCMQAR3I54\"}],\"category\":1,\"doc\":\"abababababababababababababababababababababababababababababababab\",\"reference\":\"c321212121212121212121212121212121212121212121212121212121212121\",\"total\":\"100000000\",\"vendor\":\"GDHP7PW7AK2F7DNEKOPBY7IALHMHQVJHFBZC73KOQY3NOVOFCQXLBARA\",\"version\":1},\"settled_at\":null,\"settled_ledger\":null,\"status\":\"Open\"}",
+                                      "tx":  "",
+                                      "exit":  0
+                                  },
+                  "fund-2":  {
+                                 "recovered":  true,
+                                 "result":  null,
+                                 "ledger":  6357216,
+                                 "tx":  "90b93f50c762745b8ad8d2b77fb4a0ff39a8a10d5b8ad8872fca01370da65316",
+                                 "exit":  0
+                             },
+                  "before-1":  {
+                                   "result":  "\"100000000\"",
+                                   "tx":  "",
+                                   "exit":  0
+                               },
+                  "after-settlement-1":  {
+                                             "result":  "\"70000000\"",
+                                             "tx":  "",
+                                             "exit":  0
+                                         },
+                  "fund-0":  {
+                                 "result":  {
+
+                                            },
+                                 "tx":  "d0d99f1c8d638b26f131be6377183ccc7d60964c96b2c63d7a87d45026e43234",
+                                 "exit":  0
+                             },
+                  "create-0":  {
+                                   "result":  "\"CBHR4OF6NLZJA2W6RFKWXHYFGHGE4IO4ZC6GQD6UBPKKZFC4SG6N4QPX\"",
+                                   "tx":  "cac62498e04d3f796761a303d1905d80baea673ff73e514557b6c3a7017af926",
+                                   "exit":  0
+                               },
+                  "before-3":  {
+                                   "result":  "\"100098753383\"",
+                                   "tx":  "",
+                                   "exit":  0
+                               },
+                  "missing-approval":  {
+                                           "error":  "??? error: transaction simulation failed: HostError: Error(Contract, #4)\r\nError(Contract, #4): [failing with contract error, {\"u32\":4}]\r\nError(Contract, #4): escalating error to VM trap from failed host function call: fail_with_error\r\nError(Contract, #4): [contract call failed, pay, [30cb99a5c855170b83acf500ff06f32f136a4a90953732976b54b5e3fa3ee82e, GDHP7PW7AK2F7DNEKOPBY7IALHMHQVJHFBZC73KOQY3NOVOFCQXLBARA, {\"u32\":1}, {\"i128\":\"20000000\"}]]\r\nError(Contract, #4): escalating error to VM trap from failed host function call: call",
+                                           "exit":  1
+                                       },
+                  "fund-1":  {
+                                 "result":  {
+
+                                            },
+                                 "tx":  "079ac36a05f276e98787bdf94015b7161cc12ecbcfa595c849a7a6ba4b9534c0",
+                                 "exit":  0
+                             },
+                  "approve-1":  {
+                                    "result":  {
+
+                                               },
+                                    "tx":  "db555deff95a87ff12d14244321b5080bcb9d3abd758b2088faf9a394aa30cc5",
+                                    "exit":  0
+                                },
+                  "record-settled":  {
+                                         "result":  "{\"commitment\":\"30cb99a5c855170b83acf500ff06f32f136a4a90953732976b54b5e3fa3ee82e\",\"invoice\":{\"allocations\":[{\"amount\":\"50000000\",\"vault\":\"CBHR4OF6NLZJA2W6RFKWXHYFGHGE4IO4ZC6GQD6UBPKKZFC4SG6N4QPX\"},{\"amount\":\"30000000\",\"vault\":\"CBJOQI5PZPAYW5PJ5NUFWQSAT6NMCGVJNHNEIGJRZBNCC4ARYN6KUQ6V\"},{\"amount\":\"20000000\",\"vault\":\"CAS6T7QQHHBXLMLHOGBN63IM7HEW3SNUOCP6H6FG5KZXACZCMQAR3I54\"}],\"category\":1,\"doc\":\"abababababababababababababababababababababababababababababababab\",\"reference\":\"c321212121212121212121212121212121212121212121212121212121212121\",\"total\":\"100000000\",\"vendor\":\"GDHP7PW7AK2F7DNEKOPBY7IALHMHQVJHFBZC73KOQY3NOVOFCQXLBARA\",\"version\":1},\"settled_at\":1797834416,\"settled_ledger\":6362152,\"status\":\"Settled\"}",
+                                         "tx":  "",
+                                         "exit":  0
+                                     },
+                  "create-2":  {
+                                   "result":  "\"CAS6T7QQHHBXLMLHOGBN63IM7HEW3SNUOCP6H6FG5KZXACZCMQAR3I54\"",
+                                   "tx":  "04b67fc0a476ac53bc280638e72277789897d8c1d13760e616fbe2958afe241b",
+                                   "exit":  0
+                               },
+                  "publish":  {
+                                  "result":  "\"30cb99a5c855170b83acf500ff06f32f136a4a90953732976b54b5e3fa3ee82e\"",
+                                  "tx":  "e1c233019207eb2a91c21b51c7b90a15dbb1c58ed09564f8f33d92d7120cb873",
+                                  "exit":  0
+                              },
+                  "before-0":  {
+                                   "result":  "\"100000000\"",
+                                   "tx":  "",
+                                   "exit":  0
+                               },
+                  "approve-0":  {
+                                    "result":  {
+
+                                               },
+                                    "tx":  "d1536521d6baba3092a3d0c39c1002889beced3d3ffd96ce36531259846ec2ed",
+                                    "exit":  0
+                                },
+                  "after-settlement-3":  {
+                                             "result":  "\"100198753383\"",
+                                             "tx":  "",
+                                             "exit":  0
+                                         },
+                  "after-settlement-0":  {
+                                             "result":  "\"50000000\"",
+                                             "tx":  "",
+                                             "exit":  0
+                                         },
+                  "replay":  {
+                                 "error":  "??? error: transaction simulation failed: HostError: Error(Contract, #2)\r\nError(Contract, #2): [failing with contract error, {\"u32\":2}]\r\nError(Contract, #2): escalating error to VM trap from failed host function call: fail_with_error",
+                                 "exit":  1
+                             }
+              },
+    "after-replay":  [
+                         50000000,
+                         70000000,
+                         80000000,
+                         100198753383
+                     ],
+    "before":  [
+                   100000000,
+                   100000000,
+                   100000000,
+                   100098753383
+               ],
+    "after-rejection":  [
+                            100000000,
+                            100000000,
+                            100000000,
+                            100098753383
+                        ],
+    "vendor":  "GDHP7PW7AK2F7DNEKOPBY7IALHMHQVJHFBZC73KOQY3NOVOFCQXLBARA",
+    "passed":  true,
+    "vaults":  [
+                   "CBHR4OF6NLZJA2W6RFKWXHYFGHGE4IO4ZC6GQD6UBPKKZFC4SG6N4QPX",
+                   "CBJOQI5PZPAYW5PJ5NUFWQSAT6NMCGVJNHNEIGJRZBNCC4ARYN6KUQ6V",
+                   "CAS6T7QQHHBXLMLHOGBN63IM7HEW3SNUOCP6H6FG5KZXACZCMQAR3I54"
+               ]
+}

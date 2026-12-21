@@ -1,0 +1,152 @@
+{
+  "router": "CBDM2YZLBUKWVBIBT655TB2FB3ZAVN4MT6YP5MI4QAXMOC6UPYMKX6SF",
+  "asset": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "nonce": "2026122102",
+  "reference": "d422222222222222222222222222222222222222222222222222222222222222",
+  "actors": [
+    "GDGW6C3ZCWU6YZ4ZGLQ7U5OSFWV4MQB4Z3BJK6LA2RNFMTDKQJWRRXM6",
+    "GDHIQG67EVSP3EFCKYFTMGECAXMAYSM43DKACASI3XQAWFZT4POR7H6K",
+    "GCASR2PKNBSO53R5D2KZSNLESO6G7JG4JDXKB2ETXJHFN7ZWCU5DQJPK",
+    "GDHP7PW7AK2F7DNEKOPBY7IALHMHQVJHFBZC73KOQY3NOVOFCQXLBARA"
+  ],
+  "steps": [
+    {
+      "label": "create 0",
+      "actor": "GDGW6C3ZCWU6YZ4ZGLQ7U5OSFWV4MQB4Z3BJK6LA2RNFMTDKQJWRRXM6",
+      "function": "create_vault",
+      "hash": "853353df707067d36c58cd5aded47407524c06a7755bdb2775aeb0d78f61c2cd",
+      "status": "confirmed",
+      "ledger": 6362430
+    },
+    {
+      "label": "fund 0",
+      "actor": "GDGW6C3ZCWU6YZ4ZGLQ7U5OSFWV4MQB4Z3BJK6LA2RNFMTDKQJWRRXM6",
+      "function": "transfer",
+      "hash": "37131351d8699959b2bd97bffc481a429fa09648ee58f483dec6ca85178f8b94",
+      "status": "confirmed",
+      "ledger": 6362431
+    },
+    {
+      "label": "create 1",
+      "actor": "GDHIQG67EVSP3EFCKYFTMGECAXMAYSM43DKACASI3XQAWFZT4POR7H6K",
+      "function": "create_vault",
+      "hash": "cde4dfe0bd2484e80087b4bebe5fb9e897068a04c5ca4a90fb68caa07a1807bd",
+      "status": "confirmed",
+      "ledger": 6362432
+    },
+    {
+      "label": "fund 1",
+      "actor": "GDHIQG67EVSP3EFCKYFTMGECAXMAYSM43DKACASI3XQAWFZT4POR7H6K",
+      "function": "transfer",
+      "hash": "1b6b78c86c65b12cd0527e8de95c9dc3c7f98702cde5fd1653fcedb6e48b4b78",
+      "status": "confirmed",
+      "ledger": 6362433
+    },
+    {
+      "label": "publish",
+      "actor": "GDHP7PW7AK2F7DNEKOPBY7IALHMHQVJHFBZC73KOQY3NOVOFCQXLBARA",
+      "function": "publish",
+      "hash": "6805469f32d5df8c4343303fb6e53a54f836363e611b4f7a5ac420b878559b8a",
+      "status": "confirmed",
+      "ledger": 6362435
+    },
+    {
+      "label": "wrong amount A",
+      "actor": "GDGW6C3ZCWU6YZ4ZGLQ7U5OSFWV4MQB4Z3BJK6LA2RNFMTDKQJWRRXM6",
+      "function": "approve",
+      "hash": "9b24ddf68999e498a46732d75f9286b18b55efe59ab7253cd6d822d7088a6c0f",
+      "status": "confirmed",
+      "ledger": 6362438
+    },
+    {
+      "label": "approve B",
+      "actor": "GDHIQG67EVSP3EFCKYFTMGECAXMAYSM43DKACASI3XQAWFZT4POR7H6K",
+      "function": "approve",
+      "hash": "802d631e83ef8e66f0e928b4f9540f416844234e2ab01aefe7eadeabbb28f86c",
+      "status": "confirmed",
+      "ledger": 6362439
+    },
+    {
+      "label": "wrong amount rejected",
+      "status": "simulation rejected",
+      "errorCode": 7,
+      "balancesUnchanged": true
+    },
+    {
+      "label": "revoke A",
+      "actor": "GDGW6C3ZCWU6YZ4ZGLQ7U5OSFWV4MQB4Z3BJK6LA2RNFMTDKQJWRRXM6",
+      "function": "revoke",
+      "hash": "833ae07104e054e0a6a16688622c0a43453a95f23de9be186371a6b9aa83cb64",
+      "status": "confirmed",
+      "ledger": 6362440
+    },
+    {
+      "label": "revoked approval rejected",
+      "status": "simulation rejected",
+      "errorCode": 4,
+      "balancesUnchanged": true
+    },
+    {
+      "label": "exact approval A",
+      "actor": "GDGW6C3ZCWU6YZ4ZGLQ7U5OSFWV4MQB4Z3BJK6LA2RNFMTDKQJWRRXM6",
+      "function": "approve",
+      "hash": "2ebbad775bded364a82c6a22c61f81ccf5959b9a9c143058163fe7ed4d53e909",
+      "status": "confirmed",
+      "ledger": 6362442
+    },
+    {
+      "label": "change B policy epoch",
+      "actor": "GDHIQG67EVSP3EFCKYFTMGECAXMAYSM43DKACASI3XQAWFZT4POR7H6K",
+      "function": "set_policy",
+      "hash": "0506d22d14581da40ac55afce7b2fe8dd0684e42768c7095e556a171b6c3747b",
+      "status": "confirmed",
+      "ledger": 6362443
+    },
+    {
+      "label": "stale approval rejected",
+      "status": "simulation rejected",
+      "errorCode": 5,
+      "balancesUnchanged": true
+    },
+    {
+      "label": "renew B",
+      "actor": "GDHIQG67EVSP3EFCKYFTMGECAXMAYSM43DKACASI3XQAWFZT4POR7H6K",
+      "function": "approve",
+      "hash": "d4ef3f3d66c8954aa4d289f46efc3d720ecefb1752585e8fbd2f09aee921ed68",
+      "status": "confirmed",
+      "ledger": 6362445
+    },
+    {
+      "label": "unauthorized withdrawal blocked before signer",
+      "status": "rejected"
+    },
+    {
+      "label": "third-party relay settlement",
+      "actor": "GCASR2PKNBSO53R5D2KZSNLESO6G7JG4JDXKB2ETXJHFN7ZWCU5DQJPK",
+      "function": "settle",
+      "hash": "b64e24fa00157a0515df4478418c3309c459f2a7856f279591c7ccf20e194ff8",
+      "status": "confirmed",
+      "ledger": 6362447
+    },
+    {
+      "label": "network and account mismatch blocked",
+      "status": "rejected"
+    }
+  ],
+  "passed": true,
+  "vaults": [
+    "CASKUFFUX6NLJ2YPYQXVUZ7LRKUNI7BML2DLEXZPMZ3LKTH425M6NQL4",
+    "CCEBPW3YBJTHILUPDYL4KCAUVTBDKPVLQ4QSYGYR6EIO4RPRFZXFC7VH"
+  ],
+  "digest": "500e0a4527f527d1e704a8d5131baa8388ee02e9e01e08517500cb569893b066",
+  "before": [
+    "20000000",
+    "20000000",
+    "100198066888"
+  ],
+  "after": [
+    "16000000",
+    "14000000",
+    "100208066888"
+  ]
+}
