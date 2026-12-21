@@ -16,7 +16,7 @@ Demo: https://allocra-nine.vercel.app
 - npm audit reports zero vulnerabilities for the installed lockfile. This is an advisory database result, not an independent audit.
 - Wallet API compatibility check and static frontend build pass.
 - Offline discovery tests pass. npm run test:live separately passes real RPC reads, serialization, approval eligibility, five discovered vaults, two settled invoices and the original transaction receipt.
-- Public-domain browser wallet signing remains pending; SDK/CLI signed-test evidence is not presented as extension signing evidence.
+- Public-origin wallet connection and disconnect verified against the permanent account on Testnet, with no console errors. Browser transaction signing remains pending; SDK/CLI signed-test evidence is not presented as extension signing evidence.
 - GitHub CI result must be checked on the pushed commit; adding a workflow does not establish that it passed.
 
 ## Application draft
