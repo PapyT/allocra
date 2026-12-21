@@ -17,7 +17,7 @@ Demo: https://allocra-nine.vercel.app
 - Wallet API compatibility check and static frontend build pass.
 - Offline discovery tests pass. npm run test:live separately passes real RPC reads, serialization, approval eligibility, five discovered vaults, two settled invoices and the original transaction receipt.
 - Public-origin wallet connection and disconnect verified against the permanent account on Testnet, with no console errors. Browser transaction signing remains pending; SDK/CLI signed-test evidence is not presented as extension signing evidence.
-- GitHub CI result must be checked on the pushed commit; adding a workflow does not establish that it passed.
+- GitHub CI passed on code commit 458cf9b323ca747939db674cfaa7093b1c44e371: frontend checks, audit and build; both Stellar CLI contract builds; Rust integration tests. Evidence: https://github.com/PapyT/allocra/actions/runs/50756405677
 
 ## Application draft
 Allocra is a Stellar-native shared-payment coordinator for independent treasury owners and vendors. Each treasury holds its funds in an owner-controlled policy vault. A vendor commits to an exact invoice and contribution breakdown; owners approve their individual shares. A relay settles every contribution atomically, reducing the possibility of partial invoice payment without requiring pooled custody.
