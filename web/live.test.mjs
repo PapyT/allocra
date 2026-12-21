@@ -1,0 +1,1 @@
+process.env.ALLOCRA_LIVE_TESTS='1'; await import('./smoke.mjs'); await import('./discovery.test.mjs');

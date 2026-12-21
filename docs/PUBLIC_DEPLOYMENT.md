@@ -1,4 +1,4 @@
-﻿# Allocra public testnet deployment
+# Allocra public testnet deployment
 
 Published 21 December 2026 via Vercel (papyt, Sentara Health).
 - Public URL: https://allocra-nine.vercel.app
@@ -11,5 +11,5 @@ Published 21 December 2026 via Vercel (papyt, Sentara Health).
 - Router: CBDM2YZLBUKWVBIBT655TB2FB3ZAVN4MT6YP5MI4QAXMOC6UPYMKX6SF.
 - Original transaction: https://stellar.expert/explorer/testnet/tx/a045f7c353e6ae3bb584f013855f9d3b7f6d1984c459347f4e79b2985a330fb9
 - Permanent deployment public account unchanged: GC4ZGLOS44GEN2KS3XMBOP7DMK6VYNKUPBWGXGF53ETQK4D37YSNUVW7.
-- Testnet only. Browser wallet signing on the new origin still needs validation. Independent security audit and durable full-history indexer pending. Vercel npm audit reported 2 moderate vulnerabilities and deprecated @stellar/freighter-api; investigate dependency upgrades without breaking wallet support before mainnet.
-- Source remains on PAPY-T PC; Vercel deployed directly, not from a Git remote.
+- Testnet only. Browser wallet signing on the new origin still needs validation. Independent security audit and durable full-history indexer pending. The original deployment reported two moderate advisories. The subsequent readiness pass migrates to @stellar/varial-sdk and overrides semver to its patched release; see DRIPS_READINESS.md for fresh validation.
+- Source is published at https://github.com/PapyT/allocra; Vercel is deployed directly from reviewed source files, without Git auto-deploy.

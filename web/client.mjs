@@ -1,4 +1,4 @@
-import * as wallet from '@stellar/freighter-api';
+import * as wallet from '@stellar/varial-sdk';
 import {ROUTER,ASSET,DEMO_VENDOR,DEMO_REFERENCE,DEMO_SETTLEMENT,network,explorer,hex,addr,b32,u32,u64,amount,xlm,i128,isAccount,isVault,stateName,invoiceValue,read,readInvoice,readVault,approvalReady,eligibilityReason,ledgerTime,write} from './chain.mjs';
 import {cachedDirectory,saveDirectory,scanDirectory,inspectDirectory,relevantRecords,mergeDirectory,invoiceShareUrl,parseShare} from './discovery.mjs';
 const el=id=>document.getElementById(id);

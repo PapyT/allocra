@@ -27,4 +27,4 @@ The previous separate lab testnet transaction was d803f0bcb31c5c57ecfede0dbc77ad
 
 Local logs: logs/build.log and logs/test.log. Build currently warns about deprecated deploy_v2 API and host cdylib target; neither prevented the tests. Before release, modernize the API, independently verify and retest resource limits, TTL/storage rent, security and signed testnet deployment.
 
-No competition deployment, wallet creation, balance funding, public repository push or submission has occurred. A permanent user-controlled signing identity is required before public deployment.
+Historical checkpoint: this file records the December 20 local test run. Subsequent permanent-wallet Testnet deployment, two public settlements, hosted frontend and GitHub publication are documented in TESTNET_DEPLOYMENT.md, TESTNET_DEMO.md and PUBLIC_DEPLOYMENT.md. Drips application remains pending.

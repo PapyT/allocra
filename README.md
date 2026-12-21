@@ -21,7 +21,7 @@ The application supports invoice publication, vault creation and deposits, spend
 - Two confirmed settlement cases; public deployment and evidence are in [deployments/](deployments/) and [docs/](docs/).
 - Eleven Rust integration tests previously passed against contract WASMs; frontend checks cover validation and discovery.
 - Public-domain wallet signing, user validation, independent security review and a durable full-history indexer remain pending.
-- Dependency audit previously reported two moderate vulnerabilities; wallet SDK migration is also pending.
+- Wallet adapter migrated to @stellar/varial-sdk 7.0.0; patched semver 7.8.6 is enforced through an npm override. The current audit result is recorded in docs/DRIPS_READINESS.md.
 - Prototype for test funds only. Approval is revocable and does not reserve a balance; withdrawal or policy changes may prevent settlement.
 - RPC event retention can limit discovery. Known invoice and vault identifiers can still be inspected directly.
 
@@ -50,7 +50,7 @@ npm test
 npm start
 ```
 
-Open http://localhost:4173. To produce static hosting output, run `npm run build:static`; serve `web/dist`. No backend or wallet secret is required.
+The default npm test runs deterministic checks without the network; npm run test:live separately verifies the recorded Testnet cases and requires live RPC/Horizon access. CI runs offline checks, an audit and static build, plus a separate compiled-WASM Rust test job. Open http://localhost:4173. To produce static hosting output, run `npm run build:static`; serve `web/dist`. No backend or wallet secret is required.
 
 ## Build contracts
 

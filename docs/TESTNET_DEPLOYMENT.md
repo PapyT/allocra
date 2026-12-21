@@ -23,7 +23,7 @@ Total fees: 123333903 stroops = 12.3333903 test XLM. Testnet balance after deplo
 - Router contract executable and stored vault code fetched directly from testnet, hashed, and matched the optimized local artifacts byte-for-byte by SHA-256.
 - Read-only asset() invocation returned the expected canonical XLM SAC.
 - Factory create_vault(owner=deployer,vendor=deployer,nonce=1,category=1,cap=100000000) passed RPC simulation with a VaultCreated event. This was a non-broadcast smoke test using one actor; no vault was actually created and no funds moved. It validates constructor wiring and factory path, not independent payer settlement.
-- 11 local WASM integration tests passed. A public 3-vault settlement with independent demo actors and rejected missing-approval/replay cases remains pending.
+- 11 local WASM integration tests passed. The subsequent public 3-vault settlement and missing-approval/replay rejection evidence are recorded in TESTNET_DEMO.md and deployments/testnet-demo.json.
 - Testnet only. Storage TTL, fee and restoration workflow, signing UX, independent security review, and frontend validation remain release gates.
 
 ## Signer workaround and reproducibility

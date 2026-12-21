@@ -24,4 +24,4 @@ The app's transaction builder, prepare, signer adapter, signed-transaction hash 
 ## Run and deploy
 In web/: npm ci; npm run build; npm test; npm start. Browser locally at http://localhost:4173/#directory.
 A Vercel static build config is provided. Run npm run build:static to create dist/ with exactly index.html, style.css, bundle.js. No keys, CLI configs, test runner or private workspace artifacts belong in public publish output.
-No project is deployed publicly yet at this checkpoint; intended host/account requires confirmation before creating a new project.
+Published frontend: https://allocra-nine.vercel.app. Source: https://github.com/PapyT/allocra. See PUBLIC_DEPLOYMENT.md and DRIPS_READINESS.md for the current status.

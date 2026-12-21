@@ -4,19 +4,23 @@
   "description": "Stellar testnet treasury coordination workspace",
   "main": "index.js",
   "scripts": {
-    "test": "node smoke.mjs && node discovery.test.mjs",
+    "test": "node wallet-api.test.mjs && node discovery.test.mjs",
     "build": "esbuild client.mjs --bundle --format=esm --platform=browser --outfile=bundle.js --minify",
     "start": "node server.cjs",
-    "build:static": "npm run build && node build-static.cjs"
+    "build:static": "npm run build && node build-static.cjs",
+    "test:live": "node live.test.mjs"
   },
   "keywords": [],
   "author": "",
   "license": "Apache-2.0",
   "type": "commonjs",
   "dependencies": {
-    "@stellar/freighter-api": "6.0.2",
     "@stellar/stellar-sdk": "17.5.0",
+    "@stellar/varial-sdk": "7.0.0",
     "esbuild": "0.28.2"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "semver": "7.8.6"
+  }
 }
