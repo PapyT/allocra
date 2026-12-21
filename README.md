@@ -79,3 +79,8 @@ See [deployment receipt](docs/TESTNET_DEPLOYMENT.md), [settlement evidence](docs
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [threat model](docs/THREAT_MODEL.md). Please keep changes focused and document the behavior, validation and remaining limitations. Participation in Drips requires separate program approval; publishing this repository does not establish acceptance or rewards.
+
+## License
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
+
